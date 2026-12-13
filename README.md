@@ -4,8 +4,9 @@ This is my school account, and it has some projects that I made.
 
 Here is a cool one!
 [Engagement-Optimized Java Chatbot](https://github.com/gabehj/chudGPT)
-• Java algorithm to parse user messages, classify, and respond using Gumbel-based softmax
-• Developed adaptive logit updates based on deviations from expected engagement, word counts with beta decay based on conversation position, and user profiles and feedback
+
+- Java algorithm to parse user messages, classify, and respond using Gumbel-based softmax
+- Developed adaptive logit updates based on deviations from expected engagement, word counts with beta decay based on conversation position, and user profiles and feedback
 
 <!--
 **gabehj/gabehj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
