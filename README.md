@@ -1,8 +1,9 @@
 ## Hi there :)
 
-This is my school account, which I am accessing through rlogin post-php-Oct22
+This is my school account, and it has some projects that I made.
 
-[Check out an engagement-Optimized java chatbot that I built with a team](https://github.com/gabehj/chudGPT)
+Here is a cool one!
+[Engagement-Optimized Java Chatbot](https://github.com/gabehj/chudGPT)
 • Java algorithm to parse user messages, classify, and respond using Gumbel-based softmax
 • Developed adaptive logit updates based on deviations from expected engagement, word counts with beta decay based on conversation position, and user profiles and feedback
 
